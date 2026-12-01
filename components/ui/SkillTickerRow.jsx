@@ -19,12 +19,12 @@ export default function SkillTickerRow({
 
   return (
     <div
-      className="group relative overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_4%,black_96%,transparent)] motion-reduce:overflow-visible motion-reduce:[mask-image:none]"
+      className="group relative w-full max-w-full overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_4%,black_96%,transparent)] motion-reduce:overflow-visible motion-reduce:[mask-image:none]"
       aria-label="Scrolling skills row"
     >
       <div
         className={cn(
-          "skill-marquee-track flex w-max gap-3 sm:gap-4",
+          "skill-marquee-track flex w-max max-w-none gap-3 sm:gap-4",
           direction === "right" ? "skill-marquee-right" : "skill-marquee-left",
           "group-hover:[animation-play-state:paused] group-focus-within:[animation-play-state:paused]",
         )}

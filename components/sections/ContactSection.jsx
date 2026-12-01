@@ -42,7 +42,7 @@ export default function ContactSection() {
       className="section-y bg-section"
     >
       <div className="container-page grid gap-12 lg:grid-cols-[1fr_1.2fr] lg:gap-16">
-        <Reveal>
+        <Reveal className="min-w-0">
           <SectionHeading
             id="contact-heading"
             label="Contact"
@@ -80,7 +80,7 @@ export default function ContactSection() {
           </ul>
         </Reveal>
 
-        <Reveal delay={0.16}>
+        <Reveal delay={0.16} className="min-w-0">
           <div className="card-surface rounded-feature! p-6 sm:p-8">
             <h3 className="text-xl font-semibold text-foreground">
               Send a message
