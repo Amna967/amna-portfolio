@@ -48,18 +48,24 @@ export default function ScreenshotPlaceholder({
             <div
               className={cn(
                 "relative aspect-video overflow-hidden rounded-card border bg-background/60",
-                item.src ? "border-line" : "border-dashed border-accent/35 bg-[linear-gradient(145deg,rgb(23_37_84/0.35),rgb(17_24_39/0.75))]",
+                item.src
+                  ? "border-line"
+                  : "border-dashed border-accent/35 bg-[linear-gradient(145deg,rgb(23_37_84/0.35),rgb(17_24_39/0.75))]",
                 frameClassName,
               )}
             >
               {item.src ? (
-                <Image
-                  src={item.src}
-                  alt={item.alt ?? `${label} ${index + 1}`}
-                  fill
-                  sizes="(min-width: 1024px) 560px, (min-width: 640px) 50vw, 100vw"
-                  className={cn("object-cover", imageClassName)}
-                />
+                <>
+                  {/* Spacer: purane browsers (aspect-ratio na samajhne wale) ke liye 16:9 height */}
+                  <div aria-hidden="true" style={{ paddingTop: "56.25%" }} />
+                  <Image
+                    src={item.src}
+                    alt={item.alt ?? `${label} ${index + 1}`}
+                    fill
+                    sizes="(min-width: 1024px) 560px, (min-width: 640px) 50vw, 100vw"
+                    className={cn("object-cover", imageClassName)}
+                  />
+                </>
               ) : (
                 <div
                   role="img"
