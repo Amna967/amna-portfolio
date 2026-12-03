@@ -8,6 +8,14 @@
     "start": "next start",
     "lint": "eslint"
   },
+  "browserslist": [
+    "chrome >= 87",
+    "android >= 87",
+    "safari >= 14",
+    "firefox >= 78",
+    "edge >= 88"
+  ],
+  
   "dependencies": {
     "framer-motion": "^14.14.0",
     "lucide-react": "^1.81.0",
