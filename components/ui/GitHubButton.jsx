@@ -26,7 +26,7 @@ export default function GitHubButton({
       <span
         aria-disabled="true"
         className={cn(
-          "inline-flex items-center justify-center gap-2 rounded-button border border-dashed border-line text-sm text-[#94A3B8] opacity-80",
+          "inline-flex items-center justify-center gap-2 rounded-button border border-dashed border-line text-sm text-muted opacity-80",
           size === "sm" ? "px-4 py-2" : "px-6 py-3",
           className,
         )}

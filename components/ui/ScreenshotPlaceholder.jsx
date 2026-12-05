@@ -50,7 +50,7 @@ export default function ScreenshotPlaceholder({
                 "relative aspect-video overflow-hidden rounded-card border bg-background/60",
                 item.src
                   ? "border-line"
-                  : "border-dashed border-accent/35 bg-[linear-gradient(145deg,rgb(23_37_84/0.35),rgb(17_24_39/0.75))]",
+                  : "border-dashed border-accent/35 bg-section/60",
                 frameClassName,
               )}
             >
@@ -75,10 +75,10 @@ export default function ScreenshotPlaceholder({
                   <span className="flex h-11 w-11 items-center justify-center rounded-full border border-accent/25 bg-primary/10 text-accent/80">
                     <ImageIcon className="h-5 w-5" aria-hidden="true" />
                   </span>
-                  <span className="max-w-[28rem] break-words text-[11px] font-semibold uppercase tracking-[0.18em] text-accent/90 sm:text-xs">
+                  <span className="max-w-[28rem] break-words text-[11px] font-semibold uppercase tracking-[0.18em] text-accent sm:text-xs">
                     {label}
                   </span>
-                  <span className="text-xs text-[#94A3B8]">
+                  <span className="text-xs text-muted">
                     {placeholderText || "Screenshot coming soon"}
                   </span>
                 </div>

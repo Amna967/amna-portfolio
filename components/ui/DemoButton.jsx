@@ -28,7 +28,7 @@ export default function DemoButton({
         aria-disabled="true"
         title={isPlaceholderUrl(href) ? "Add the real demo URL in data/projects.js" : undefined}
         className={cn(
-          "inline-flex cursor-not-allowed items-center justify-center gap-2 rounded-button border border-dashed border-line text-sm text-[#94A3B8] opacity-80",
+          "inline-flex cursor-not-allowed items-center justify-center gap-2 rounded-button border border-dashed border-line text-sm text-muted opacity-80",
           size === "sm" ? "px-4 py-2" : "px-6 py-3",
           className,
         )}

@@ -102,7 +102,7 @@ function ServiceCard({ title, description, technologies, icon, center = false })
         <div className={cn("min-w-0", center && "w-full")}>
           <h3
             className={cn(
-              "font-semibold tracking-tight text-[#F8FAFC]",
+              "font-semibold tracking-tight text-foreground",
               center ? "text-xl sm:text-2xl" : "text-lg sm:text-xl",
             )}
           >
@@ -112,10 +112,9 @@ function ServiceCard({ title, description, technologies, icon, center = false })
             className={cn(
               "mt-2 leading-relaxed",
               center
-                ? "mx-auto max-w-md text-sm sm:text-base"
+                ? "mx-auto max-w-md text-sm text-foreground sm:text-base"
                 : "text-sm text-muted sm:text-[0.95rem]",
             )}
-            style={center ? { color: "#E2E8F0" } : undefined}
           >
             {description}
           </p>
@@ -132,7 +131,7 @@ function ServiceCard({ title, description, technologies, icon, center = false })
                   className={cn(
                     "border-line/90",
                     center
-                      ? "border-accent/20 bg-background/45 text-[#E2E8F0]"
+                      ? "border-accent/20 bg-background/45 text-foreground"
                       : "bg-background/55 text-muted",
                   )}
                 >

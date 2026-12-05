@@ -18,7 +18,7 @@ export default function PrimaryButton({
   ...props
 }) {
   const classes = cn(
-    "inline-flex cursor-pointer items-center justify-center gap-2 rounded-button bg-primary font-semibold text-white shadow-soft transition duration-200 hover:-translate-y-0.5 hover:shadow-glow hover:brightness-110",
+    "inline-flex cursor-pointer items-center justify-center gap-2 rounded-button bg-primary font-semibold text-white shadow-soft transition duration-200 hover:-translate-y-0.5 hover:bg-primary-hover hover:shadow-soft",
     sizes[size],
     className,
   );

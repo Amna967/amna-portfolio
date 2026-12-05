@@ -118,8 +118,7 @@ export default function AboutSection() {
                         {item.label}
                       </p>
                       <p
-                        className="mt-1 text-sm font-semibold leading-snug sm:text-base"
-                        style={{ color: "#F8FAFC" }}
+                        className="mt-1 text-sm font-semibold leading-snug text-foreground sm:text-base"
                       >
                         {item.value}
                       </p>
@@ -136,7 +135,7 @@ export default function AboutSection() {
           <div className="mt-8 flex flex-wrap gap-3">
             {strengths.map((strength, index) => (
               <Reveal key={strength} delay={0.16 + index * 0.16}>
-                <span className="inline-flex items-center rounded-full border border-line bg-base/40 px-4 py-2 text-sm font-medium text-muted">
+                <span className="inline-flex items-center rounded-full border border-line bg-background/40 px-4 py-2 text-sm font-medium text-muted">
                   {strength}
                 </span>
               </Reveal>

@@ -70,7 +70,7 @@ export default function CredentialCard({ credential, delay = 0 }) {
                   "group-focus-visible:opacity-100",
                 )}
               >
-                <span className="inline-flex items-center gap-1.5 rounded-full border border-line bg-background/80 px-2.5 py-1 text-[11px] font-medium text-[#F8FAFC] backdrop-blur-sm">
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-line bg-background/80 px-2.5 py-1 text-[11px] font-medium text-white backdrop-blur-sm">
                   <ZoomIn className="h-3.5 w-3.5 text-accent" />
                   Preview
                 </span>
@@ -91,7 +91,7 @@ export default function CredentialCard({ credential, delay = 0 }) {
               href={credential.src}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-sm font-semibold text-accent transition-colors hover:text-[#93c5fd] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-accent transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
               aria-label={`View PDF: ${credential.title} (opens in a new tab)`}
             >
               View PDF
@@ -101,7 +101,7 @@ export default function CredentialCard({ credential, delay = 0 }) {
             <button
               type="button"
               onClick={() => setOpen(true)}
-              className="inline-flex items-center gap-2 text-sm font-semibold text-accent transition-colors hover:text-[#93c5fd] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-accent transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
             >
               View Certificate
               <ZoomIn className="h-4 w-4" aria-hidden="true" />

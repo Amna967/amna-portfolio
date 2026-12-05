@@ -154,7 +154,7 @@ function BackToProjects() {
   return (
     <Link
       href="/#projects"
-      className="inline-flex items-center gap-2 text-sm font-medium text-[#94A3B8] transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+      className="inline-flex items-center gap-2 text-sm font-medium text-muted transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
     >
       <ArrowLeft className="h-4 w-4" aria-hidden="true" />
       Back to Projects
@@ -186,10 +186,10 @@ function Timeline() {
               <span className="relative z-10 flex h-12 w-12 items-center justify-center rounded-full border border-accent/45 bg-primary/20 text-sm font-bold text-accent shadow-[0_0_0_6px_rgb(11_16_32/1)]">
                 {index + 1}
               </span>
-              <h3 className="mt-5 text-base font-semibold text-[#F8FAFC]">
+              <h3 className="mt-5 text-base font-semibold text-foreground">
                 {step.title}
               </h3>
-              <p className="mt-2 text-sm leading-relaxed text-[#CBD5E1]">
+              <p className="mt-2 text-sm leading-relaxed text-foreground">
                 {step.description}
               </p>
             </motion.li>
@@ -216,10 +216,10 @@ function Timeline() {
               {index + 1}
             </span>
             <div className="min-w-0 pt-1">
-              <h3 className="text-base font-semibold text-[#F8FAFC]">
+              <h3 className="text-base font-semibold text-foreground">
                 {step.title}
               </h3>
-              <p className="mt-2 text-sm leading-relaxed text-[#CBD5E1]">
+              <p className="mt-2 text-sm leading-relaxed text-foreground">
                 {step.description}
               </p>
             </div>
@@ -249,7 +249,7 @@ export default function SupportFlowDetail() {
             <p className="mt-3 text-lg font-medium text-accent sm:text-xl">
               AI-Assisted Customer Support Platform
             </p>
-            <p className="mt-5 max-w-3xl text-base leading-relaxed text-[#CBD5E1] sm:text-lg">
+            <p className="mt-5 max-w-3xl text-base leading-relaxed text-foreground sm:text-lg">
               A full-stack, role-based customer support ticketing platform designed
               to streamline ticket intake, assignment, response, and resolution
               across Admin, Agent, and Customer workflows.
@@ -300,10 +300,10 @@ export default function SupportFlowDetail() {
                       <p className="text-xs font-semibold uppercase tracking-widest text-accent">
                         {group.primary ? "Primary Dashboard" : "Supporting Dashboard"}
                       </p>
-                      <h3 className="mt-2 text-lg font-semibold text-[#F8FAFC]">
+                      <h3 className="mt-2 text-lg font-semibold text-foreground">
                         {group.title}
                       </h3>
-                      <p className="mt-2 text-sm leading-relaxed text-[#CBD5E1]">
+                      <p className="mt-2 text-sm leading-relaxed text-foreground">
                         {group.description}
                       </p>
                     </div>
@@ -360,11 +360,11 @@ export default function SupportFlowDetail() {
                         <span className="flex h-11 w-11 items-center justify-center rounded-button bg-primary/15 text-accent">
                           <Icon className="h-5 w-5" aria-hidden="true" />
                         </span>
-                        <h3 className="text-lg font-semibold text-[#F8FAFC]">
+                        <h3 className="text-lg font-semibold text-foreground">
                           {card.title}
                         </h3>
                       </div>
-                      <p className="mt-4 text-sm leading-relaxed text-[#CBD5E1] sm:text-base">
+                      <p className="mt-4 text-sm leading-relaxed text-foreground sm:text-base">
                         {card.description}
                       </p>
                       <div className="mt-5">
@@ -376,8 +376,8 @@ export default function SupportFlowDetail() {
                           className="bg-background/30"
                         />
                       </div>
-                      <p className="mt-4 rounded-card border border-line bg-background/45 px-4 py-3 text-sm text-[#94A3B8]">
-                        <span className="font-medium text-[#F8FAFC]">Accuracy note: </span>
+                      <p className="mt-4 rounded-card border border-line bg-background/45 px-4 py-3 text-sm text-muted">
+                        <span className="font-medium text-foreground">Accuracy note: </span>
                         {card.note}
                       </p>
                     </article>
@@ -402,18 +402,18 @@ export default function SupportFlowDetail() {
                   <span className="flex h-11 w-11 items-center justify-center rounded-button bg-primary/15 text-accent">
                     <Workflow className="h-5 w-5" aria-hidden="true" />
                   </span>
-                  <h3 className="text-lg font-semibold text-[#F8FAFC]">
+                  <h3 className="text-lg font-semibold text-foreground">
                     Ticket Created Webhook
                   </h3>
                 </div>
-                <p className="mt-4 text-sm leading-relaxed text-[#CBD5E1] sm:text-base">
+                <p className="mt-4 text-sm leading-relaxed text-foreground sm:text-base">
                   When a customer creates a ticket, the backend can send a signed{" "}
-                  <span className="font-medium text-[#F8FAFC]">ticket.created</span>{" "}
+                  <span className="font-medium text-foreground">ticket.created</span>{" "}
                   webhook to a configured n8n endpoint. The payload includes ticket,
                   customer, and attachment-count information, and delivery uses
                   HMAC-based signature headers for verification.
                 </p>
-                <ul className="mt-5 space-y-3 text-sm text-[#CBD5E1]">
+                <ul className="mt-5 space-y-3 text-sm text-foreground">
                   <li className="flex gap-3">
                     <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
                     <span>Implemented trigger: ticket creation event.</span>

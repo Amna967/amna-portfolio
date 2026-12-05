@@ -109,7 +109,7 @@ function BackToProjects() {
   return (
     <Link
       href="/#projects"
-      className="inline-flex items-center gap-2 text-sm font-medium text-[#94A3B8] transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+      className="inline-flex items-center gap-2 text-sm font-medium text-muted transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
     >
       <ArrowLeft className="h-4 w-4" aria-hidden="true" />
       Back to Projects
@@ -169,7 +169,7 @@ export default function EShopDetail() {
               </motion.p>
               <motion.p
                 variants={heroItem}
-                className="mt-5 max-w-2xl text-base leading-relaxed text-[#CBD5E1] sm:text-lg"
+                className="mt-5 max-w-2xl text-base leading-relaxed text-foreground sm:text-lg"
               >
                 A responsive storefront built with React.js and Vite, integrating
                 DummyJSON REST API data to deliver product browsing, category
@@ -204,7 +204,7 @@ export default function EShopDetail() {
                   <p className="text-xs font-semibold uppercase tracking-widest text-accent">
                     Homepage Preview
                   </p>
-                  <span className="rounded-full border border-line bg-section/70 px-2.5 py-1 text-[11px] text-[#94A3B8]">
+                  <span className="rounded-full border border-line bg-section/70 px-2.5 py-1 text-[11px] text-muted">
                     Live storefront
                   </span>
                 </div>
@@ -235,7 +235,7 @@ export default function EShopDetail() {
                     <p className="text-xs font-semibold uppercase tracking-widest text-accent">
                       {card.title}
                     </p>
-                    <p className="mt-3 text-sm leading-relaxed text-[#CBD5E1] sm:text-base">
+                    <p className="mt-3 text-sm leading-relaxed text-foreground sm:text-base">
                       {card.description}
                     </p>
                   </article>
@@ -269,10 +269,10 @@ export default function EShopDetail() {
                         <p className="text-xs font-semibold uppercase tracking-widest text-accent">
                           Screen {index + 1}
                         </p>
-                        <h3 className="mt-2 text-2xl font-semibold tracking-tight text-[#F8FAFC] sm:text-3xl">
+                        <h3 className="mt-2 text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
                           {shot.label}
                         </h3>
-                        <p className="mt-4 text-base leading-relaxed text-[#CBD5E1]">
+                        <p className="mt-4 text-base leading-relaxed text-foreground">
                           {shot.description}
                         </p>
                       </div>
@@ -310,10 +310,10 @@ export default function EShopDetail() {
                       <span className="flex h-11 w-11 items-center justify-center rounded-button bg-primary/15 text-accent">
                         <Icon className="h-5 w-5" aria-hidden="true" />
                       </span>
-                      <h3 className="mt-4 text-lg font-semibold text-[#F8FAFC]">
+                      <h3 className="mt-4 text-lg font-semibold text-foreground">
                         {feature.title}
                       </h3>
-                      <p className="mt-3 text-sm leading-relaxed text-[#CBD5E1] sm:text-base">
+                      <p className="mt-3 text-sm leading-relaxed text-foreground sm:text-base">
                         {feature.description}
                       </p>
                     </article>
@@ -355,11 +355,11 @@ export default function EShopDetail() {
               </p>
               <h2
                 id="cta-heading"
-                className="mt-3 text-2xl font-bold tracking-tight text-[#F8FAFC] sm:text-3xl"
+                className="mt-3 text-2xl font-bold tracking-tight text-foreground sm:text-3xl"
               >
                 View the live store or browse the source code
               </h2>
-              <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#CBD5E1]">
+              <p className="mt-4 max-w-2xl text-base leading-relaxed text-foreground">
                 See the E-Commerce Store in action, or review the implementation details on GitHub.
               </p>
               <div className="mt-7 flex flex-wrap gap-4">
