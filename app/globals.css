@@ -2,22 +2,22 @@
 
 /* ---------- Design tokens (your exact palette) ---------- */
 @theme {
-  --color-background: #FAF6F0;
-  --color-section: #F1EADF;
-  --color-card: #FFFDF9;
-  --color-primary: #B4471F;
-  --color-primary-hover: #9A3A17;
-  --color-accent: #B4471F;
-  --color-foreground: #1F1B16;
-  --color-muted: #6B6358;
-  --color-line: #DDD3C3;
+  --color-background: #F8F7F9;
+  --color-section: #F0EEF2;
+  --color-card: #FFFFFF;
+  --color-primary: #7A2E65;
+  --color-primary-hover: #632350;
+  --color-accent: #4A4350;
+  --color-foreground: #17141A;
+  --color-muted: #615B68;
+  --color-line: #E5E0E8;
 
   --radius-button: 0.75rem;
   --radius-card: 1rem;
   --radius-feature: 1.5rem;
 
-  --shadow-soft: 0 2px 12px rgb(31 27 22 / 0.08);
-  --shadow-glow: 0 2px 12px rgb(31 27 22 / 0.08);
+  --shadow-soft: 0 2px 12px rgb(23 20 26 / 0.08);
+  --shadow-glow: 0 2px 12px rgb(23 20 26 / 0.08);
 }
 
 @theme inline {
@@ -42,12 +42,12 @@
   }
 
   ::selection {
-    background: rgb(180 71 31 / 0.25);
+    background: rgb(122 46 101 / 0.2);
     color: var(--color-foreground);
   }
 
   :focus-visible {
-    outline: 2px solid var(--color-accent);
+    outline: 2px solid var(--color-primary);
     outline-offset: 3px;
     border-radius: 0.25rem;
   }
@@ -93,7 +93,7 @@
   @media (hover: hover) {
     &:hover {
       transform: translateY(-2px);
-      border-color: #C9BBA5;
+      border-color: #CFC6D4;
     }
   }
 }

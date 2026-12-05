@@ -17,17 +17,17 @@ export function AmnaMark({ className, title = "AMNA logo" }) {
     >
       <defs>
         <linearGradient id={aGrad} x1="14" y1="10" x2="50" y2="54" gradientUnits="userSpaceOnUse">
-          <stop offset="0" stopColor="#B4471F" />
-          <stop offset="1" stopColor="#B4471F" />
+          <stop offset="0" stopColor="#7A2E65" />
+          <stop offset="1" stopColor="#7A2E65" />
         </linearGradient>
         <linearGradient id={orbitGrad} x1="10" y1="18" x2="54" y2="46" gradientUnits="userSpaceOnUse">
-          <stop offset="0" stopColor="#B4471F" stopOpacity="0.2" />
-          <stop offset="0.45" stopColor="#B4471F" />
-          <stop offset="1" stopColor="#1F1B16" />
+          <stop offset="0" stopColor="#7A2E65" stopOpacity="0.2" />
+          <stop offset="0.45" stopColor="#7A2E65" />
+          <stop offset="1" stopColor="#17141A" />
         </linearGradient>
       </defs>
       <path d="M32 11L15.5 47.5H22.2L25.2 40.7H38.8L41.8 47.5H48.5L32 11Z" fill={`url(#${aGrad})`} />
-      <path d="M32 20.2L27.4 35.2H36.6L32 20.2Z" fill="#FAF6F0" fillOpacity="0.18" />
+      <path d="M32 20.2L27.4 35.2H36.6L32 20.2Z" fill="#F8F7F9" fillOpacity="0.18" />
       <path
         d="M12 37.5C16.2 43.4 23.4 47 32 47C43.2 47 52.5 41 56.5 32.2"
         stroke={`url(#${orbitGrad})`}
@@ -36,15 +36,15 @@ export function AmnaMark({ className, title = "AMNA logo" }) {
       />
       <path
         d="M52.2 28.4L56.8 31.7L51.4 33.2"
-        stroke="#B4471F"
+        stroke="#7A2E65"
         strokeWidth="2.4"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
-      <rect x="24" y="52.5" width="3.2" height="3.2" rx="0.8" fill="#B4471F" />
-      <rect x="30.4" y="52.5" width="3.2" height="3.2" rx="0.8" fill="#1F1B16" />
-      <rect x="36.8" y="52.5" width="3.2" height="3.2" rx="0.8" fill="#B4471F" fillOpacity="0.75" />
-      <path d="M27.2 54.1H30.4M33.6 54.1H36.8" stroke="#B4471F" strokeOpacity="0.55" strokeWidth="1.2" strokeLinecap="round" />
+      <rect x="24" y="52.5" width="3.2" height="3.2" rx="0.8" fill="#7A2E65" />
+      <rect x="30.4" y="52.5" width="3.2" height="3.2" rx="0.8" fill="#17141A" />
+      <rect x="36.8" y="52.5" width="3.2" height="3.2" rx="0.8" fill="#7A2E65" fillOpacity="0.75" />
+      <path d="M27.2 54.1H30.4M33.6 54.1H36.8" stroke="#7A2E65" strokeOpacity="0.55" strokeWidth="1.2" strokeLinecap="round" />
     </svg>
   );
 }

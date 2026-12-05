@@ -47,7 +47,7 @@ export default function MobileMenu({
                     className={cn(
                       "rounded-2xl px-4 py-3 text-sm font-medium transition-[color,background-color,border-color] duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent",
                       isActive
-                        ? "bg-primary/12 text-foreground"
+                        ? "bg-primary/12 text-primary"
                         : "text-muted hover:bg-section hover:text-foreground/90",
                     )}
                   >
