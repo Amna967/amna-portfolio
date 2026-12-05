@@ -12,23 +12,17 @@ export const siteConfig = {
   url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
 
   hero: {
-    heading: "Building Digital Products & Intelligent Automations.",
-    subtitle: "Full-Stack Developer | AI Integration & Automation",
+    heading: "Full-stack developer. I build web apps and n8n automations.",
+    subtitle: "Open to paid internships, freelance and full-time roles",
     intro:
-      "I build responsive web applications, integrate APIs, and develop intelligent automation workflows using modern technologies.",
+      "I work with React, Next.js, FastAPI and PostgreSQL. Recently I built SupportFlow AI, a ticketing system that classifies and prioritises support requests.",
   },
 
   about: {
     paragraphs: [
-      "I'm a Full-Stack Developer passionate about building practical web applications and intelligent solutions.",
-
-      "I work with technologies like React.js, Next.js, JavaScript, Python/FastAPI, and PostgreSQL to develop responsive user interfaces, backend APIs, and full-stack applications.",
-
-      "I'm particularly interested in AI integration and workflow automation, using tools like AI and n8n to make applications smarter and processes more efficient.",
-
-      "I believe in continuous learning, problem-solving, and adapting to new technologies. I enjoy exploring solutions independently, understanding how things work, and turning ideas into functional applications.",
-
-      "My goal is to contribute to meaningful projects, grow as a developer, and build technology that solves real-world problems.",
+      "I work across the full stack with React, Next.js, FastAPI and PostgreSQL, from the user interface to the API and the database.",
+      "I also use AI and n8n to automate workflows. In SupportFlow AI, AI sorts each support ticket by category and priority, and agents can start a reply from an AI draft.",
+      "I learn by building things and working out how they function on my own.",
     ],
   },
 

@@ -26,7 +26,7 @@ const serviceCards = [
     id: "frontend",
     position: "top",
     title: "Frontend Development",
-    description: "Responsive and modern web interfaces.",
+    description: "Responsive interfaces with React and Next.js.",
     technologies: ["React.js", "Next.js", "JavaScript", "Tailwind CSS"],
     icon: MonitorSmartphone,
   },
@@ -34,7 +34,7 @@ const serviceCards = [
     id: "backend",
     position: "left",
     title: "Backend Development",
-    description: "Building APIs and server-side functionality.",
+    description: "REST APIs and database logic with FastAPI.",
     technologies: ["Python / FastAPI", "SQLAlchemy", "PostgreSQL", "MySQL"],
     icon: Server,
   },
@@ -42,7 +42,7 @@ const serviceCards = [
     id: "api",
     position: "right",
     title: "API Integration",
-    description: "Connecting applications with external services.",
+    description: "REST APIs with JWT authentication, used from React through Axios.",
     technologies: ["REST APIs", "Axios", "JWT Authentication"],
     icon: PlugZap,
   },
@@ -50,7 +50,7 @@ const serviceCards = [
     id: "ai",
     position: "bottom",
     title: "AI Integration & Automation",
-    description: "Adding AI capabilities and automating workflows.",
+    description: "Gemini AI features and n8n workflows connected through webhooks.",
     technologies: ["Gemini AI", "n8n", "Webhooks"],
     icon: BrainCircuit,
   },
@@ -156,9 +156,9 @@ export default function ServicesSection() {
         <Reveal>
           <SectionHeading
             id="services-heading"
-            label="What I can help you with"
-            title="Turning Ideas Into Digital Solutions"
-            description="From modern web experiences to intelligent automation, explore the solutions I can build with technology."
+            label="What I can build"
+            title="Web apps, APIs and automations"
+            description="I build the interface, the backend and the automation, and connect them together."
             align="center"
             className="max-w-3xl"
           />
@@ -180,8 +180,8 @@ export default function ServicesSection() {
             <Reveal className="lg:col-start-2 lg:row-start-2" delay={0.08}>
               <ServiceCard
                 center
-                title="Core Technologies"
-                description="Technologies I use to build digital solutions."
+                title="Core stack"
+                description="The tools I use most."
                 technologies={coreTechnologies}
                 icon={Layers}
               />

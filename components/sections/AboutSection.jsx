@@ -49,7 +49,7 @@ export default function AboutSection() {
               <SectionHeading
                 id="about-heading"
                 label="About Me"
-                title="Building intelligent digital experiences with purpose."
+                title="I build web apps and the automations that run them."
                 titleClassName="text-[1.75rem] sm:text-[2rem] lg:text-[2.5rem] lg:leading-tight"
               />
             </Reveal>

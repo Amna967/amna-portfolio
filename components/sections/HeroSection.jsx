@@ -66,7 +66,7 @@ export default function HeroSection() {
                 <motion.h1
                   id="hero-heading"
                   variants={fadeUp}
-                  className="text-gradient mt-6 pb-1 text-4xl font-extrabold leading-[1.15] tracking-tight sm:text-5xl lg:text-6xl xl:text-7xl"
+                  className="text-gradient mt-6 max-w-3xl pb-1 text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl lg:text-5xl"
                 >
                   {siteConfig.hero.heading}
                 </motion.h1>
