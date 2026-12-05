@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils";
 function SkillPill({ skill }) {
   return (
     <li className="shrink-0 list-none">
-      <span className="inline-flex items-center whitespace-nowrap rounded-full border border-line bg-card/70 px-4 py-2.5 text-sm font-medium text-foreground shadow-[0_4px_20px_rgb(0_0_0/0.18)] sm:px-5 sm:py-3 sm:text-[0.95rem]">
+      <span className="inline-flex items-center whitespace-nowrap rounded-full border border-line bg-card px-4 py-2.5 text-sm font-medium text-foreground sm:px-5 sm:py-3 sm:text-[0.95rem]">
         {skill}
       </span>
     </li>

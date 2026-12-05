@@ -69,7 +69,7 @@ function ServiceIcon({ icon: Icon, size = "md" }) {
   return (
     <span
       className={cn(
-        "inline-flex shrink-0 items-center justify-center rounded-full border border-accent/25 bg-primary/12 text-accent shadow-[0_0_0_1px_rgba(96,165,250,0.1),0_0_24px_rgba(96,165,250,0.18)] transition-[box-shadow,border-color,background-color] duration-300 group-hover:border-accent/40 group-hover:shadow-[0_0_0_1px_rgba(96,165,250,0.16),0_0_34px_rgba(96,165,250,0.28)]",
+        "inline-flex shrink-0 items-center justify-center rounded-full border border-accent/25 bg-primary/12 text-accent transition-[border-color,background-color] duration-300 group-hover:border-accent/40",
         isLarge ? "h-14 w-14 sm:h-16 sm:w-16" : "h-12 w-12",
       )}
     >
@@ -86,16 +86,15 @@ function ServiceCard({ title, description, technologies, icon, center = false })
   return (
     <article
       className={cn(
-        "card-surface group relative h-full overflow-hidden border-line/90",
-        "transition-[transform,border-color,box-shadow] duration-300 ease-out [@media(hover:hover)]:hover:-translate-y-1 [@media(hover:hover)]:hover:border-accent/45 [@media(hover:hover)]:hover:shadow-glow",
-        center &&
-          "border-accent/25 bg-[linear-gradient(145deg,rgba(37,53,99,0.72),rgba(17,24,39,0.88))]",
+        "card-surface group relative h-full overflow-hidden border-line",
+        "transition-[transform,border-color,box-shadow] duration-300 ease-out [@media(hover:hover)]:hover:-translate-y-1 [@media(hover:hover)]:hover:border-accent/45 [@media(hover:hover)]:hover:shadow-soft",
+        center && "border-accent/25 bg-card",
         center ? "p-6 sm:p-7 lg:p-8" : "p-5 sm:p-6",
       )}
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-accent/35 to-transparent"
+        className="pointer-events-none absolute inset-x-0 top-0 h-px bg-line"
       />
       <div className={cn("flex gap-4", center && "flex-col items-center text-center sm:gap-5")}>
         <ServiceIcon icon={icon} size={center ? "lg" : "md"} />
@@ -170,11 +169,11 @@ export default function ServicesSection() {
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 hidden lg:block"
           >
-            <div className="absolute left-1/2 top-[16.5%] h-[14%] w-px -translate-x-1/2 bg-gradient-to-b from-accent/10 via-accent/45 to-accent/10" />
-            <div className="absolute left-1/2 bottom-[16.5%] h-[14%] w-px -translate-x-1/2 bg-gradient-to-b from-accent/10 via-accent/45 to-accent/10" />
-            <div className="absolute top-1/2 left-[17%] h-px w-[13%] -translate-y-1/2 bg-gradient-to-r from-accent/10 via-accent/45 to-accent/10" />
-            <div className="absolute top-1/2 right-[17%] h-px w-[13%] -translate-y-1/2 bg-gradient-to-r from-accent/10 via-accent/45 to-accent/10" />
-            <div className="absolute left-1/2 top-1/2 h-28 w-28 -translate-x-1/2 -translate-y-1/2 rounded-full border border-accent/10 bg-accent/[0.03] blur-[1px]" />
+            <div className="absolute left-1/2 top-[16.5%] h-[14%] w-px -translate-x-1/2 bg-line" />
+            <div className="absolute left-1/2 bottom-[16.5%] h-[14%] w-px -translate-x-1/2 bg-line" />
+            <div className="absolute top-1/2 left-[17%] h-px w-[13%] -translate-y-1/2 bg-line" />
+            <div className="absolute top-1/2 right-[17%] h-px w-[13%] -translate-y-1/2 bg-line" />
+            <div className="absolute left-1/2 top-1/2 h-28 w-28 -translate-x-1/2 -translate-y-1/2 rounded-full border border-line bg-background" />
           </div>
 
           <div className="grid gap-5 sm:gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.12fr)_minmax(0,1fr)] lg:grid-rows-[auto_auto_auto] lg:items-stretch lg:gap-7">

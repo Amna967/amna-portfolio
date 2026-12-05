@@ -35,9 +35,9 @@ export default function NavLink({ href, label, isActive, onClick }) {
       onMouseLeave={handleMouseLeave}
       aria-current={isActive ? "true" : undefined}
       className={cn(
-        "group relative rounded-full border border-transparent bg-transparent px-3.5 py-2 text-sm font-medium transition-[color,border-color,background-color,box-shadow] duration-500 ease-in-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent",
+        "group relative rounded-full border border-transparent bg-transparent px-3.5 py-2 text-sm font-medium transition-[color,border-color,background-color] duration-500 ease-in-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent",
         isActive ? "text-foreground" : "text-muted",
-        "hover:border-accent/35 hover:bg-primary/15 hover:text-foreground/90 hover:shadow-[0_4px_18px_rgb(96_165_250/0.12)]",
+        "hover:border-accent/35 hover:bg-primary/15 hover:text-foreground/90",
       )}
     >
       <span className="relative block overflow-hidden" aria-hidden="true">

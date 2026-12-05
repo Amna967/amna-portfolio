@@ -33,7 +33,7 @@ export default function MobileMenu({
         >
           <nav
             aria-label="Mobile navigation"
-            className="rounded-3xl border border-line/80 bg-section/90 p-3 shadow-[0_12px_36px_rgb(2_6_23/0.24)] backdrop-blur-xl"
+            className="rounded-3xl border border-line bg-background p-3"
           >
             <div className="flex flex-col gap-1">
               {links.map((link) => {
@@ -48,7 +48,7 @@ export default function MobileMenu({
                       "rounded-2xl px-4 py-3 text-sm font-medium transition-[color,background-color,border-color] duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent",
                       isActive
                         ? "bg-primary/12 text-foreground"
-                        : "text-muted hover:bg-white/[0.03] hover:text-foreground/90",
+                        : "text-muted hover:bg-section hover:text-foreground/90",
                     )}
                   >
                     {link.label}
@@ -62,7 +62,7 @@ export default function MobileMenu({
               target="_blank"
               rel="noopener noreferrer"
               onClick={onClose}
-              className="mt-3 flex items-center justify-center gap-2 rounded-2xl border border-accent/35 bg-primary/15 px-4 py-3 text-sm font-medium text-foreground transition-[color,border-color,background-color,box-shadow] duration-200 hover:border-accent/55 hover:bg-primary/20 hover:shadow-[0_4px_18px_rgb(96_165_250/0.1)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              className="mt-3 flex items-center justify-center gap-2 rounded-2xl border border-accent/35 bg-primary/15 px-4 py-3 text-sm font-medium text-foreground transition-[color,border-color,background-color] duration-200 hover:border-accent/55 hover:bg-primary/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
             >
               <span>Contact Me</span>
               <svg

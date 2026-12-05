@@ -65,21 +65,6 @@ export default function Footer() {
                   wordmarkClassName="text-5xl! sm:text-7xl!"
                 />
               </Link>
-              {/* Flash: a light streak that sweeps across once, after the wipe finishes */}
-              <span
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-0 overflow-hidden rounded-lg"
-              >
-                <span
-                  style={{
-                    transform: visible
-                      ? "translateX(400%) skewX(-12deg)"
-                      : "translateX(-150%) skewX(-12deg)",
-                    transitionDelay: "1s",
-                  }}
-                  className="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-transparent via-white/35 to-transparent transition-transform duration-[1200ms] ease-in-out motion-reduce:transition-none"
-                />
-              </span>
             </div>
 
             <p className="mt-2 text-sm text-muted">{siteConfig.title}</p>

@@ -61,11 +61,9 @@ export default function Navbar() {
     <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-5 sm:pt-4">
       <div
         className={cn(
-          "mx-auto flex h-14 w-full max-w-6xl items-center justify-between rounded-full border px-4 transition-[background-color,border-color,box-shadow] duration-300 sm:h-16 sm:px-6",
-          "bg-section/75 border-line/80 shadow-[0_8px_30px_rgb(0_0_0/0.12)] backdrop-blur-xl",
-          "hover:shadow-[0_10px_34px_rgb(15_23_42/0.22)]",
-          (scrolled || menuOpen) &&
-            "bg-section/90 border-accent/20 shadow-[0_10px_36px_rgb(2_6_23/0.28)]",
+          "mx-auto flex h-14 w-full max-w-6xl items-center justify-between rounded-full border px-4 transition-[background-color,border-color] duration-300 sm:h-16 sm:px-6",
+          "bg-background border-line",
+          (scrolled || menuOpen) && "bg-background border-line",
         )}
       >
         <a
@@ -97,7 +95,7 @@ export default function Navbar() {
             target="_blank"
             rel="noopener noreferrer"
             onClick={closeMenu}
-            className="hidden items-center justify-center gap-2 rounded-full border border-accent/35 bg-primary/15 px-4 py-2 text-sm font-medium text-foreground transition-[color,border-color,box-shadow,background-color] duration-200 hover:border-accent/55 hover:bg-primary/20 hover:shadow-[0_4px_18px_rgb(96_165_250/0.12)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent lg:inline-flex"
+            className="hidden items-center justify-center gap-2 rounded-full border border-accent/35 bg-primary/15 px-4 py-2 text-sm font-medium text-foreground transition-[color,border-color,background-color] duration-200 hover:border-accent/55 hover:bg-primary/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent lg:inline-flex"
           >
             <span>Contact Me</span>
             <svg
@@ -121,7 +119,7 @@ export default function Navbar() {
             aria-label={menuOpen ? "Close menu" : "Open menu"}
             aria-expanded={menuOpen}
             aria-controls="mobile-menu"
-            className="flex h-10 w-10 items-center justify-center rounded-full border border-line/80 text-foreground transition-[color,border-color,box-shadow,background-color] duration-200 hover:border-accent/45 hover:text-accent hover:shadow-[0_4px_16px_rgb(96_165_250/0.08)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent lg:hidden"
+            className="flex h-10 w-10 items-center justify-center rounded-full border border-line text-foreground transition-[color,border-color,background-color] duration-200 hover:border-accent/45 hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent lg:hidden"
           >
             {menuOpen ? (
               <X className="h-5 w-5" aria-hidden="true" />

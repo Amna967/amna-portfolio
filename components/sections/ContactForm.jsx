@@ -60,12 +60,12 @@ function Field({ name, label, error, multiline = false, ...inputProps }) {
         className={cn(
           "mt-2 w-full rounded-button border bg-background/60 px-4 py-3 text-base text-foreground transition-colors placeholder:text-muted/60 focus:border-accent",
           multiline && "resize-y",
-          error ? "border-red-400/70" : "border-line",
+          error ? "border-red-700/40" : "border-line",
         )}
         {...inputProps}
       />
       {error && (
-        <p id={errorId} className="mt-2 text-sm text-red-400">
+        <p id={errorId} className="mt-2 text-sm text-red-700">
           {error}
         </p>
       )}
@@ -237,7 +237,7 @@ export default function ContactForm() {
       {status === "error" && (
         <p
           role="alert"
-          className="rounded-button border border-red-400/40 bg-red-400/10 px-4 py-3 text-sm text-red-300"
+          className="rounded-button border border-red-700/40 bg-red-700/10 px-4 py-3 text-sm text-red-700"
         >
           {errorMessage}
         </p>

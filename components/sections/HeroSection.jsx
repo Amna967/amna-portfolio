@@ -44,44 +44,6 @@ export default function HeroSection() {
         <div className="container-page relative grid min-h-svh items-center gap-12 pb-20 pt-32 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
           {/* Left: main message */}
           <div className="relative">
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute -inset-x-6 -inset-y-8 sm:-inset-x-10"
-            >
-              {[
-                { left: "8%", top: "12%", size: 3, delay: 0, duration: 4.8 },
-                { left: "22%", top: "28%", size: 2, delay: 1.1, duration: 5.4 },
-                { left: "36%", top: "8%", size: 2, delay: 0.6, duration: 4.4 },
-                { left: "48%", top: "22%", size: 3, delay: 1.8, duration: 5.8 },
-                { left: "62%", top: "14%", size: 2, delay: 0.3, duration: 4.9 },
-                { left: "74%", top: "30%", size: 2, delay: 1.4, duration: 5.2 },
-                { left: "16%", top: "58%", size: 2, delay: 2.1, duration: 5.6 },
-                { left: "34%", top: "66%", size: 3, delay: 0.9, duration: 5.1 },
-                { left: "56%", top: "60%", size: 2, delay: 1.7, duration: 4.7 },
-                { left: "70%", top: "72%", size: 2, delay: 0.5, duration: 5.5 },
-                { left: "84%", top: "54%", size: 3, delay: 1.2, duration: 5.9 },
-                { left: "44%", top: "78%", size: 2, delay: 2.3, duration: 4.6 },
-              ].map((star, i) => (
-                <motion.span
-                  key={i}
-                  className="absolute rounded-full bg-white/80 shadow-[0_0_10px_rgba(96,165,250,0.35)] motion-reduce:animate-none"
-                  style={{
-                    left: star.left,
-                    top: star.top,
-                    width: star.size,
-                    height: star.size,
-                  }}
-                  animate={{ opacity: [0.15, 0.55, 0.15], scale: [0.85, 1.35, 0.85] }}
-                  transition={{
-                    duration: star.duration,
-                    delay: star.delay,
-                    repeat: Infinity,
-                    ease: "easeInOut",
-                  }}
-                />
-              ))}
-            </div>
-
             <motion.div
               initial={{ clipPath: "inset(0 100% 0 0)", opacity: 0.001 }}
               animate={{ clipPath: "inset(0 0% 0 0)", opacity: 1 }}

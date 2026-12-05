@@ -183,7 +183,7 @@ function Timeline() {
               transition={{ duration: 0.45, delay: index * 0.08, ease: "easeOut" }}
               className="relative flex flex-col items-center text-center"
             >
-              <span className="relative z-10 flex h-12 w-12 items-center justify-center rounded-full border border-accent/45 bg-primary/20 text-sm font-bold text-accent shadow-[0_0_0_6px_rgb(11_16_32/1)]">
+              <span className="relative z-10 flex h-12 w-12 items-center justify-center rounded-full border border-accent/45 bg-primary/20 text-sm font-bold text-accent shadow-[0_0_0_6px_#FAF6F0]">
                 {index + 1}
               </span>
               <h3 className="mt-5 text-base font-semibold text-foreground">
@@ -212,7 +212,7 @@ function Timeline() {
             transition={{ duration: 0.45, delay: index * 0.06, ease: "easeOut" }}
             className="relative flex gap-4 pl-1 sm:gap-5"
           >
-            <span className="relative z-10 mt-0.5 flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-accent/45 bg-primary/20 text-sm font-bold text-accent shadow-[0_0_0_6px_rgb(11_16_32/1)]">
+            <span className="relative z-10 mt-0.5 flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-accent/45 bg-primary/20 text-sm font-bold text-accent shadow-[0_0_0_6px_#FAF6F0]">
               {index + 1}
             </span>
             <div className="min-w-0 pt-1">

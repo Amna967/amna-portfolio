@@ -72,7 +72,7 @@ export default function ScreenshotPlaceholder({
                   aria-label={`${label} placeholder`}
                   className="flex h-full flex-col items-center justify-center gap-3 px-4 text-center"
                 >
-                  <span className="flex h-11 w-11 items-center justify-center rounded-full border border-accent/25 bg-primary/10 text-accent/80">
+                  <span className="flex h-11 w-11 items-center justify-center rounded-full border border-accent/25 bg-primary/10 text-accent">
                     <ImageIcon className="h-5 w-5" aria-hidden="true" />
                   </span>
                   <span className="max-w-[28rem] break-words text-[11px] font-semibold uppercase tracking-[0.18em] text-accent sm:text-xs">
