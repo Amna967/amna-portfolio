@@ -14,11 +14,12 @@ export const projects = [
   {
     id: "supportflow-ai",
     featured: true,
+    badge: "Featured Project",
     title: "SupportFlow AI",
-    subtitle: "AI-Assisted Customer Support Platform",
-    tagline: "AI-Assisted Customer Support Platform",
+    subtitle: "Support ticketing with AI triage",
+    tagline: "Support ticketing with AI triage",
     shortDescription:
-      "A role-based customer support ticketing platform with dedicated Admin, Agent, and Customer dashboards, Gemini AI assistance, and outbound n8n webhook integration.",
+      "Customers submit tickets with PDF or image attachments, and Gemini sorts each one by category and priority. An admin assigns it to an agent, who replies, chats with the customer, or starts from an AI draft. Creating a ticket also sends a signed webhook to n8n.",
     overview:
       "SupportFlow AI is a full-stack, role-based customer support ticketing platform where customers submit tickets, admins manage and assign work, and agents respond and resolve issues with AI-assisted workflows.",
     problem:
@@ -35,7 +36,7 @@ export const projects = [
     ],
     features: [
       "Role-based Admin, Agent, and Customer dashboards",
-      "Ticket creation, assignment, messaging, and lifecycle tracking",
+      "Customer and agent chat, plus internal notes for agents",
       "Gemini AI ticket classification and reply draft assistance",
       "Signed n8n webhook triggered on ticket creation",
     ],
@@ -55,10 +56,10 @@ export const projects = [
     id: "e-shop",
     featured: true,
     title: "E-Commerce Store",
-    subtitle: "React E-Commerce Web Application",
-    tagline: "React E-Commerce Web Application",
+    subtitle: "Storefront built with React",
+    tagline: "Storefront built with React",
     shortDescription:
-      "A responsive React e-commerce storefront with product browsing, category filtering, product detail pages, cart management, and live DummyJSON API integration.",
+      "A React storefront that loads products from the DummyJSON API. You can filter by category, open a product page and manage a cart.",
     overview:
       "E-Commerce Store is a React.js and Vite storefront that fetches live product data from the DummyJSON REST API. It includes a browsable product catalog, category-based filtering, detailed product pages, and a shopping cart experience designed for a smooth user flow.",
     technologies: [
@@ -77,7 +78,7 @@ export const projects = [
     ],
     screenshotLabel: "E-Commerce Store Preview",
     previewLabel: "E-Commerce Store Preview",
-    previewBadge: "Storefront view",
+    previewBadge: "Storefront",
     screenshots: [
       {
         src: "/images/projects/eshop/eshop-home.PNG",

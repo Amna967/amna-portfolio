@@ -10,7 +10,7 @@ export const workflows = [
     summary:
       "n8n workflow for managing leads with Google Sheets, AI-generated emails, Gmail, and status updates.",
     overview:
-      "An n8n automation workflow that manages leads using Google Sheets, checks lead information automatically, generates personalized emails using AI, sends emails through Gmail, updates lead status automatically, and handles leads with missing email information.",
+      "An n8n workflow that reads leads from Google Sheets, checks their details, writes a personalised email with AI, sends it through Gmail and updates the lead's status. Leads without an email address are handled separately.",
     problem:
       "Lead management tasks such as checking lead information, writing emails, sending follow-ups, and updating lead status can require repeated manual effort.",
     steps: [
@@ -51,7 +51,7 @@ export const workflows = [
     summary:
       "n8n workflow for competitor pricing data, market analysis with Gemini AI, reporting, and failure notifications.",
     overview:
-      "An n8n automation workflow that fetches competitor product data through REST API, cleans and processes product information using JavaScript, stores pricing history in Google Sheets, generates market analysis, pricing recommendations, and competitive insights using Gemini AI, compiles reports and delivers them through Gmail, and sends failure notifications when API requests fail.",
+      "An n8n workflow that pulls competitor product data from a REST API, cleans it with JavaScript and stores the price history in Google Sheets. Gemini AI then writes a market analysis with pricing recommendations, which is sent as an emailed report. If an API request fails, it sends a failure notification.",
     problem:
       "Tracking competitor pricing and turning raw product data into useful market intelligence can be time-consuming when handled manually.",
     steps: [
@@ -97,7 +97,7 @@ export const workflows = [
     summary:
       "n8n workflow that classifies customer queries with Gemini AI, routes them, and sends Gmail responses.",
     overview:
-      "An n8n automation workflow that receives customer messages from a React application, classifies queries using Gemini AI, generates professional email responses, routes queries by category using a Switch Node, sends responses through Gmail, communicates through webhooks, and handles API failures.",
+      "An n8n workflow that receives customer messages from a React app through a webhook. Gemini AI classifies each query and writes a reply, a Switch node routes it by category, and Gmail sends the response. API failures are handled.",
     problem:
       "Customer support emails can require manual classification, response drafting, and routing before a reply is sent.",
     steps: [

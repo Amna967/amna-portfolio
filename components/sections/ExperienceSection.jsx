@@ -119,15 +119,13 @@ export default function ExperienceSection() {
           >
             <article className="card-surface h-full p-6 sm:p-8">
               <p className="text-xs font-semibold uppercase tracking-widest text-accent">
-                Internship Focus
+                What I worked on
               </p>
               <h3 className="mt-3 text-xl font-semibold text-foreground sm:text-2xl">
                 Frontend Development &amp; API Integration
               </h3>
               <p className="mt-4 leading-relaxed text-muted">
-                Contributed to frontend development tasks and API integration
-                work, building practical experience through real-world
-                implementation and collaboration.
+                I worked on both the frontend and the backend, building APIs with FastAPI and connecting the frontend to them.
               </p>
               <ul className="mt-5 space-y-3 text-muted">
                 <li className="flex items-start gap-3">
@@ -136,7 +134,7 @@ export default function ExperienceSection() {
                     aria-hidden="true"
                   />
                   <span>
-                    Worked on frontend interface development and implementation.
+                    Built frontend screens.
                   </span>
                 </li>
                 <li className="flex items-start gap-3">
@@ -145,8 +143,7 @@ export default function ExperienceSection() {
                     aria-hidden="true"
                   />
                   <span>
-                    Gained hands-on experience integrating APIs into application
-                    workflows.
+                    Built FastAPI APIs and integrated them with the frontend.
                   </span>
                 </li>
                 <li className="flex items-start gap-3">
@@ -155,8 +152,7 @@ export default function ExperienceSection() {
                     aria-hidden="true"
                   />
                   <span>
-                    Strengthened practical development skills through real-world
-                    project experience.
+                    Learned how a team works together and how projects run inside a company.
                   </span>
                 </li>
               </ul>

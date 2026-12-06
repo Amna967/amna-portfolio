@@ -110,8 +110,8 @@ const aiCards = [
     title: "AI Ticket Classification",
     icon: Bot,
     description:
-      "On ticket creation, Gemini AI analyzes the customer’s title and description and suggests a category, priority, and summary. The suggestion is shown for review, and the customer can apply it before submitting the ticket.",
-    note: "Implemented as a suggestion flow only. The system does not automatically assign tickets or send replies.",
+      "When a customer writes a ticket, Gemini suggests a category, priority and summary from the title and description. The customer can review and apply them before submitting.",
+    note: "Suggestions only. The system never assigns tickets or sends replies on its own.",
     screenshot: {
       label: "AI Ticket Classification & Priority Detection",
       src: "/images/projects/supportflow-ai/create-ticket-ai.PNG",
@@ -122,8 +122,8 @@ const aiCards = [
     title: "AI Reply Draft Generation",
     icon: CheckCircle2,
     description:
-      "Inside the agent ticket workspace, Gemini AI can generate a reply draft based on ticket context. The draft is inserted into the composer for the agent to review and edit before sending.",
-    note: "Implemented as a human-in-the-loop draft. No automatic customer reply is sent by AI.",
+      "In the agent's ticket workspace, Gemini can draft a reply from the ticket context. The draft goes into the composer, and the agent edits and sends it.",
+    note: "No reply is ever sent by AI on its own.",
     screenshot: {
       label: "AI-Generated Reply Suggestions",
       src: "/images/projects/supportflow-ai/ai-reply-draft.PNG",
@@ -241,18 +241,16 @@ export default function SupportFlowDetail() {
 
           <header className="mt-8 max-w-4xl">
             <span className="inline-flex rounded-full border border-line bg-background/60 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-accent">
-              Featured Project Case Study
+              Case study
             </span>
             <h1 className="text-gradient mt-4 pb-1 text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl lg:text-5xl">
               SupportFlow AI
             </h1>
             <p className="mt-3 text-lg font-medium text-accent sm:text-xl">
-              AI-Assisted Customer Support Platform
+              Support ticketing with AI triage
             </p>
             <p className="mt-5 max-w-3xl text-base leading-relaxed text-foreground sm:text-lg">
-              A full-stack, role-based customer support ticketing platform designed
-              to streamline ticket intake, assignment, response, and resolution
-              across Admin, Agent, and Customer workflows.
+              Customers submit tickets, admins assign them, and agents reply and close them. Gemini AI helps sort tickets and draft replies.
             </p>
             <div className="mt-7 flex flex-wrap gap-4">
               <DemoButton
@@ -276,9 +274,9 @@ export default function SupportFlowDetail() {
             <section aria-labelledby="overview-heading" className="mt-14">
               <SectionHeading
                 id="overview-heading"
-                label="Project Overview"
-                title="Purpose-built support operations"
-                description="SupportFlow AI is a role-based customer support ticketing platform that helps teams manage requests from submission to closure. It combines structured ticket workflows, role-specific dashboards, Gemini AI assistance, and an outbound n8n webhook integration point."
+                label="Overview"
+                title="How it works"
+                description="SupportFlow AI is a ticketing system for support teams. Customers submit requests, admins assign them to agents, and agents reply until the ticket is closed. Each role has its own dashboard. Gemini AI helps with sorting and replies, and a webhook notifies n8n when a ticket is created."
               />
             </section>
           </Reveal>
@@ -287,9 +285,9 @@ export default function SupportFlowDetail() {
             <Reveal>
               <SectionHeading
                 id="dashboards-heading"
-                label="Dashboard Interfaces"
-                title="Three role-based workspaces"
-                description="Each dashboard is designed around the responsibilities of its user role, with the Admin dashboard serving as the primary operational view."
+                label="Dashboards"
+                title="One for each role"
+                description="Admins track tickets and assignments, agents work on their assigned tickets, and customers create tickets and follow the replies."
               />
             </Reveal>
             <div className="mt-8 space-y-8">
@@ -335,7 +333,7 @@ export default function SupportFlowDetail() {
                 id="lifecycle-heading"
                 label="Ticket Lifecycle"
                 title="From submission to closure"
-                description="The platform follows a clear support workflow, with AI assistance and role-based actions at the right stages."
+                description="Five steps, with AI help when a ticket is created and when an agent writes a reply."
               />
             </Reveal>
             <Timeline />
@@ -345,9 +343,9 @@ export default function SupportFlowDetail() {
             <Reveal>
               <SectionHeading
                 id="ai-heading"
-                label="Gemini AI Integration"
-                title="Practical AI assistance, kept reviewable"
-                description="SupportFlow AI uses Google Gemini AI for two implemented assistance features. Both are designed to support human decision-making rather than replace it."
+                label="Gemini AI"
+                title="AI suggests, people decide"
+                description="Gemini does two things: it suggests a category, priority and summary for a new ticket, and it drafts replies for agents. A person reviews both before anything is sent."
               />
             </Reveal>
             <div className="mt-8 grid gap-6 lg:grid-cols-2">
@@ -377,7 +375,7 @@ export default function SupportFlowDetail() {
                         />
                       </div>
                       <p className="mt-4 rounded-card border border-line bg-background/45 px-4 py-3 text-sm text-muted">
-                        <span className="font-medium text-foreground">Accuracy note: </span>
+                        <span className="font-medium text-foreground">Note: </span>
                         {card.note}
                       </p>
                     </article>
@@ -391,9 +389,9 @@ export default function SupportFlowDetail() {
             <Reveal>
               <SectionHeading
                 id="n8n-heading"
-                label="n8n Webhook Integration"
-                title="Outbound automation hook"
-                description="SupportFlow AI includes an implemented backend integration point for n8n. The current codebase emits a signed outbound webhook when a ticket is created."
+                label="n8n webhook"
+                title="Triggered when a ticket is created"
+                description="When a customer creates a ticket, the backend sends a signed webhook to n8n."
               />
             </Reveal>
             <div className="card-surface mt-8 grid gap-6 p-6 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:p-8">
@@ -409,22 +407,20 @@ export default function SupportFlowDetail() {
                 <p className="mt-4 text-sm leading-relaxed text-foreground sm:text-base">
                   When a customer creates a ticket, the backend can send a signed{" "}
                   <span className="font-medium text-foreground">ticket.created</span>{" "}
-                  webhook to a configured n8n endpoint. The payload includes ticket,
-                  customer, and attachment-count information, and delivery uses
-                  HMAC-based signature headers for verification.
+                  webhook to a configured n8n endpoint. The payload has the ticket, the customer and the number of attachments. A signature header lets n8n verify the request.
                 </p>
                 <ul className="mt-5 space-y-3 text-sm text-foreground">
                   <li className="flex gap-3">
                     <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
-                    <span>Implemented trigger: ticket creation event.</span>
+                    <span>Trigger: ticket creation.</span>
                   </li>
                   <li className="flex gap-3">
                     <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
-                    <span>Implemented behavior: signed outbound webhook delivery with configuration toggles.</span>
+                    <span>Delivery: signed webhook, can be switched on or off in the configuration.</span>
                   </li>
                   <li className="flex gap-3">
                     <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
-                    <span>Not claimed here: a complete n8n workflow inside the repository or additional automated events.</span>
+                    <span>Scope: only this event is wired up. The n8n workflow itself is not part of this repository.</span>
                   </li>
                 </ul>
                 <div className="mt-6">
@@ -455,9 +451,8 @@ export default function SupportFlowDetail() {
             <Reveal>
               <SectionHeading
                 id="stack-heading"
-                label="Technology Stack"
-                title="Built with a practical full-stack architecture"
-                description="The stack below reflects technologies confirmed in the SupportFlow AI implementation."
+                label="Tech stack"
+                title="What it is built with"
               />
             </Reveal>
             <div className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">

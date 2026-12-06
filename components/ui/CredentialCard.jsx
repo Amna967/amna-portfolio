@@ -80,7 +80,7 @@ export default function CredentialCard({ credential, delay = 0 }) {
         ) : (
           <div className="mt-4 flex min-h-[6rem] items-center rounded-card border border-dashed border-accent/25 bg-background/30 px-4 py-4">
             <p className="text-sm leading-relaxed text-muted">
-              Original document available for secure viewing in a new tab.
+              Opens the original document in a new tab.
             </p>
           </div>
         )}

@@ -167,7 +167,7 @@ export default function ContactForm() {
         </span>
         <h3 className="text-xl font-semibold text-foreground">Message sent</h3>
         <p className="leading-relaxed text-muted">
-          Thank you for reaching out. I will get back to you as soon as I can.
+          Thanks, I got your message. I'll reply by email.
         </p>
         <SecondaryButton size="sm" onClick={() => setStatus("idle")}>
           Send another message
@@ -216,7 +216,7 @@ export default function ContactForm() {
         multiline
         rows={6}
         maxLength={2000}
-        placeholder="How can I help you?"
+        placeholder="Your message"
         value={values.message}
         onChange={handleChange}
         error={errors.message}

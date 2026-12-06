@@ -47,7 +47,7 @@ export default function ContactSection() {
             id="contact-heading"
             label="Contact"
             title="Get in touch"
-            description="Have an opportunity, a project, or a question? Send me a message or reach out through any of these channels."
+            description="Email me or send a message below. I'm looking for paid internships, freelance work and full-time roles."
           />
 
           <ul className="mt-8 space-y-4">

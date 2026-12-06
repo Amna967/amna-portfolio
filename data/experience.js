@@ -7,7 +7,7 @@ export const experience = [
     company: "",
     period: "August 2026 – October 2026",
     summary:
-      "Gaining practical experience, strengthening my skills, and turning knowledge into real-world development experience.",
+      "Built frontend screens and FastAPI APIs, and learned how teams work in a company.",
     highlights: [],
     technologies: [],
     certificate: {

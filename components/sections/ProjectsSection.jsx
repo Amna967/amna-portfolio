@@ -43,7 +43,7 @@ export default function ProjectsSection() {
                 n8n Automation Workflows
               </h3>
               <p className="mt-2 max-w-2xl text-muted">
-                Practical workflow automation demonstrations using n8n.
+                Three n8n workflows I built, each with a write-up and a GitHub repo.
               </p>
             </Reveal>
 

@@ -4,9 +4,9 @@
 export const siteConfig = {
   name: "Amna",
   logo: "AMNA.",
-  title: "Full-Stack Developer | AI Integration & Automation",
+  title: "Full-Stack Developer and n8n Automation",
   description:
-    "Portfolio of Amna, a Full-Stack Developer specializing in AI integration and workflow automation, building responsive web applications with Next.js, FastAPI, and n8n.",
+    "Portfolio of Amna, a full-stack developer working with Next.js, FastAPI and n8n.",
 
   // Your deployed site URL (used for SEO). Set NEXT_PUBLIC_SITE_URL after deployment.
   url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",

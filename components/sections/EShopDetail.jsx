@@ -26,61 +26,54 @@ const screenshots = [
     label: "Homepage",
     src: "/images/projects/eshop/eshop-home.PNG",
     alt: "E-Commerce Store homepage screenshot",
-    description:
-      "The homepage introduces the storefront with a clean landing experience, setting the visual tone for browsing products and navigating the shop.",
+    description: "The landing page of the store.",
   },
   {
     label: "Products Listing",
     src: "/images/projects/eshop/eshop-products.PNG",
     alt: "E-Commerce Store products listing screenshot",
     description:
-      "The products page displays live catalog data from the DummyJSON REST API, giving users a clear browsing experience with filtering controls for product discovery.",
+      "Products come from the DummyJSON API, and a category filter narrows the list.",
   },
   {
     label: "Product Details",
     src: "/images/projects/eshop/eshop-product-details.PNG",
     alt: "E-Commerce Store product details screenshot",
-    description:
-      "Each product detail view presents key information such as pricing, description, and purchase actions, helping users evaluate an item before adding it to the cart.",
+    description: "Each product has its own page with price and description.",
   },
   {
     label: "Shopping Cart",
     src: "/images/projects/eshop/eshop-cart.PNG",
     alt: "E-Commerce Store shopping cart screenshot",
     description:
-      "The cart page brings selected products together in one place, allowing users to review items and manage quantities as part of the shopping flow.",
+      "The cart lists the chosen items, and quantities and items can be managed.",
   },
 ];
 
 const features = [
   {
     title: "Product Browsing",
-    description:
-      "Browse a live storefront catalog powered by DummyJSON, with product cards that make it easy to scan items and move into details.",
+    description: "Product listing loaded from DummyJSON.",
     icon: Store,
   },
   {
     title: "Category Filtering",
-    description:
-      "Filter the product listing by category to narrow results quickly and create a more focused shopping experience.",
+    description: "Filter products by category.",
     icon: Filter,
   },
   {
     title: "Product Details",
-    description:
-      "Open dedicated product pages to view pricing, descriptions, and item-specific information before making a cart decision.",
+    description: "A page for each product with price and description.",
     icon: Layers,
   },
   {
     title: "Shopping Cart",
-    description:
-      "Add products to the cart and manage selected items through a dedicated cart flow designed for clear purchase review.",
+    description: "Add products to the cart and manage quantities and items.",
     icon: ShoppingCart,
   },
   {
     title: "REST API Integration",
-    description:
-      "Fetch and render dynamic product data through DummyJSON REST API requests, keeping the storefront content data-driven.",
+    description: "Product data is fetched from the DummyJSON REST API.",
     icon: ExternalLink,
   },
 ];
@@ -91,17 +84,17 @@ const overviewCards = [
   {
     title: "Purpose",
     description:
-      "E-Commerce Store was built as a modern storefront experience where users can browse products, inspect details, and manage items in a cart through a clean, responsive interface.",
+      "A storefront where you can browse products, open one and use a cart.",
   },
   {
     title: "Implementation",
     description:
-      "The application uses React.js with Vite for a fast frontend foundation, while DummyJSON provides REST API data for dynamic product listings and detail views.",
+      "Built with React and Vite. Product data comes from the DummyJSON REST API.",
   },
   {
     title: "User Flow",
     description:
-      "From homepage discovery to product filtering, detail review, and cart management, the interface is structured around a practical shopping journey.",
+      "Homepage, then the product list with a category filter, then a product page, then the cart.",
   },
 ];
 
@@ -153,7 +146,7 @@ export default function EShopDetail() {
                 variants={heroItem}
                 className="inline-flex rounded-full border border-line bg-background/60 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-accent"
               >
-                Featured Project Case Study
+                Case study
               </motion.span>
               <motion.h1
                 variants={heroItem}
@@ -165,16 +158,13 @@ export default function EShopDetail() {
                 variants={heroItem}
                 className="mt-3 text-lg font-medium text-accent sm:text-xl"
               >
-                React E-Commerce Web Application
+                Storefront built with React
               </motion.p>
               <motion.p
                 variants={heroItem}
                 className="mt-5 max-w-2xl text-base leading-relaxed text-foreground sm:text-lg"
               >
-                A responsive storefront built with React.js and Vite, integrating
-                DummyJSON REST API data to deliver product browsing, category
-                filtering, product details, and cart management in a polished
-                shopping experience.
+                A responsive storefront built with React and Vite. It loads products from the DummyJSON API and has category filtering, product pages and a cart.
               </motion.p>
               <motion.ul
                 variants={heroItem}
@@ -223,9 +213,9 @@ export default function EShopDetail() {
             <Reveal>
               <SectionHeading
                 id="overview-heading"
-                label="Project Overview"
-                title="A practical storefront experience"
-                description="E-Commerce Store focuses on the core flow of online shopping: discovering products, exploring details, and managing a cart. The project combines a React.js frontend, Vite tooling, and DummyJSON REST API data to deliver a responsive and dynamic e-commerce interface."
+                label="Overview"
+                title="A small storefront"
+                description="The project covers the basic shopping flow: browse products, open a product, and use a cart. It is built with React, Vite and data from the DummyJSON REST API."
               />
             </Reveal>
             <div className="mt-8 grid gap-6 md:grid-cols-3">
@@ -248,9 +238,9 @@ export default function EShopDetail() {
             <Reveal>
               <SectionHeading
                 id="screenshots-heading"
-                label="Screenshot Showcase"
-                title="Key screens across the shopping flow"
-                description="Each screen highlights a confirmed part of the E-Commerce Store experience, from landing and browsing to product evaluation and cart review."
+                label="Screenshots"
+                title="The shopping flow, screen by screen"
+                description="Homepage, products, product page and cart."
               />
             </Reveal>
             <div className="mt-10 space-y-10">
@@ -296,9 +286,8 @@ export default function EShopDetail() {
             <Reveal>
               <SectionHeading
                 id="features-heading"
-                label="Core Features"
-                title="Built around confirmed storefront functionality"
-                description="The feature set below reflects implemented capabilities visible in the application and source code."
+                label="Features"
+                title="What it does"
               />
             </Reveal>
             <div className="mt-8 grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
@@ -327,9 +316,8 @@ export default function EShopDetail() {
             <Reveal>
               <SectionHeading
                 id="tech-heading"
-                label="Technology Stack"
-                title="Tools used to build the storefront"
-                description="The stack below reflects the confirmed technologies used in the E-Commerce Store project."
+                label="Tech stack"
+                title="What it is built with"
               />
             </Reveal>
             <Reveal delay={0.08}>
@@ -351,16 +339,16 @@ export default function EShopDetail() {
               className="card-surface mt-16 overflow-hidden p-8 sm:p-10"
             >
               <p className="text-sm font-semibold uppercase tracking-widest text-accent">
-                Explore the Project
+                Try it
               </p>
               <h2
                 id="cta-heading"
                 className="mt-3 text-2xl font-bold tracking-tight text-foreground sm:text-3xl"
               >
-                View the live store or browse the source code
+                Live store and source code
               </h2>
               <p className="mt-4 max-w-2xl text-base leading-relaxed text-foreground">
-                See the E-Commerce Store in action, or review the implementation details on GitHub.
+                Open the live demo, or read the code on GitHub.
               </p>
               <div className="mt-7 flex flex-wrap gap-4">
                 <DemoButton href={demoUrl} title="E-Commerce Store" label="Live Demo" />

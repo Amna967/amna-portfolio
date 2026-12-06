@@ -65,7 +65,7 @@ export default function CredentialsSection() {
               Certificates &amp; Recommendations
             </h2>
             <p className="mt-4 text-base leading-relaxed text-muted sm:text-lg">
-              Academic recommendations and certifications supporting my technical and professional background.
+              Reference letters from my university, and my certificates.
             </p>
           </div>
         </Reveal>

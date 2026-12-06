@@ -4,7 +4,6 @@ import { CalendarDays, GraduationCap, School } from "lucide-react";
 import { education } from "@/data/education";
 import SectionHeading from "@/components/ui/SectionHeading";
 import Reveal from "@/components/ui/Reveal";
-import DegreeGallery from "@/components/ui/DegreeGallery";
 
 export default function EducationSection() {
   const item = education[0];
@@ -22,7 +21,7 @@ export default function EducationSection() {
               id="education-heading"
               label="Education"
               title="Academic background"
-              description="The foundation behind my work in software development."
+              description="Where I studied"
             />
           </Reveal>
 
@@ -54,10 +53,6 @@ export default function EducationSection() {
               </div>
             </article>
           </Reveal>
-        </div>
-
-        <div className="mt-14">
-          <DegreeGallery />
         </div>
       </div>
     </section>

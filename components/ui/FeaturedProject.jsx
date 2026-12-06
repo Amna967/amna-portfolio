@@ -16,6 +16,7 @@ export default function FeaturedProject({ project }) {
     title,
     subtitle,
     tagline,
+    badge,
     shortDescription,
     overview,
     technologies = [],
@@ -44,9 +45,11 @@ export default function FeaturedProject({ project }) {
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 1, ease: "easeOut" }}
         >
-          <span className="inline-flex rounded-full border border-line bg-background/60 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-accent">
-            Featured Project
-          </span>
+          {badge ? (
+            <span className="inline-flex rounded-full border border-line bg-background/60 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-accent">
+              {badge}
+            </span>
+          ) : null}
 
           <h3
             id={`${id}-title`}

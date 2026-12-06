@@ -14,9 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Amna | Full-Stack Developer | AI Integration & Automation",
+  title: "Amna | Full-Stack Developer",
   description:
-    "Portfolio of a Full-Stack Developer focused on web development, API integration, AI integration and automation.",
+    "Portfolio of Amna, a full-stack developer building web apps with Next.js and FastAPI, and automations with n8n.",
   icons: {
     icon: "/icon.svg",
     shortcut: "/icon.svg",
